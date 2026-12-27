@@ -1,0 +1,40 @@
+@'
+# Simulation output
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.vvp
+*.out
+*.log
+
+# FPGA synthesis and implementation output
+*.bit
+*.bin
+*.mcs
+*.jed
+*.sof
+*.pof
+*.qpf
+*.qsf
+*.runs/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.Xil/
+*.jou
+*.str
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+'@ | Set-Content -Encoding ascii .gitignore
